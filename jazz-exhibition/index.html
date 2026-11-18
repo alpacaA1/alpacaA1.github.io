@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a1230" />
+    <meta name="description" content="鼓凳上的群英谱：一个爵士新手的听歌笔记。一位乐手，一幅肖像，一张唱片。" />
+    <title>鼓凳上的群英谱 · Portrait in Rhythm</title>
+    <script>
+      (() => {
+        let saved;
+        try { saved = localStorage.getItem('pir.theme'); } catch {}
+        document.documentElement.dataset.theme = saved === 'night' || (saved !== 'day' && matchMedia('(prefers-color-scheme: dark)').matches) ? 'night' : 'day';
+      })();
+    </script>
+    <script type="module" crossorigin src="/jazz-exhibition/assets/index-Du0ih-hZ.js"></script>
+    <link rel="modulepreload" crossorigin href="/jazz-exhibition/assets/react-b1IjfZLA.js">
+    <link rel="modulepreload" crossorigin href="/jazz-exhibition/assets/motion-DrShYiCn.js">
+    <link rel="modulepreload" crossorigin href="/jazz-exhibition/assets/content-CqQWm31t.js">
+    <link rel="stylesheet" crossorigin href="/jazz-exhibition/assets/index-fKb4UoVf.css">
+  </head>
+  <body><div id="root"></div></body>
+</html>
